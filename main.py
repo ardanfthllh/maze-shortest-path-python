@@ -1,5 +1,9 @@
 import os
 
+# Guard: the solver below trusts the kit format (one '#'/'.'/'S'/'E'
+# grid per maze, blank-line separated). Anything else is a hard error
+# in main(), never a silently wrong distance.
+
 
 def solve(data):
     # data: bytearray holding every maze of the file, mutated in place:
